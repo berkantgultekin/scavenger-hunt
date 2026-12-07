@@ -1,94 +1,59 @@
 ---
-  name: Holiday Hunt 2023
+  name: INNOV.FIND
   description: Find decorations and complete challenges to score points!
   image_path: templates/holiday_2023.jpg
   victory_item_name: Group Christmas card photo
   categories:
-    - name: Decor
+    - name: Things
       points: 2
       items:
         - Star on top of a tree
         - Candy cane
-        - Red bow
-        - Paper snowflake
         - Candle in a window
         - Christmas tree in a window
         - Bell
         - Nativity scene
         - Santa's sleigh
         - Lamp post with lights
-        - Santa letter mailbox
         - Gingerbread house
         - Snow globe
-        - Stocking
         - Poinsettia
         - Broken or missing lights
-    - name: Characters
-      points: 3
-      items:
-        - Santa Claus
-        - Snowman
-        - Penguin
-        - Elf
-        - Rudolph
-        - Carolers
-        - The Grinch
-        - Nutcracker
-        - Anna or Elsa from Frozen
-        - Polar bear
-        - Gnome
-        - Dinosaur
-    - name: Phrases
-      points: 4
-      items:
-        - Merry Christmas
-        - Merry and Bright
-        - Noel
-        - Feliz Navidad
-        - Peace
-        - Ho Ho Ho!
-        - Joy
-        - Snow
     - name: Special Features
       points: 5
       items:
-        - Decorations on a roof (not including lights)
-        - Santa falling off the roof
         - Something dancing
-        - Snow shovel
         - More than 3 animals together
         - Moving decorations
         - Giant ornaments
         - Christmas train
-        - A leg lamp
-        - Decorated car
         - Ugly Christmas sweater
-        - Leftover Fall or Halloween decorations
-        - Dog wearing a sweater
     - name: Challenges - Easy
       points: 6
       items:
-        - Teammate wearing a Santa hat
-        - Stand on something tall and shout, "Merry Christmas to all and to all a good night!"
+        - Bring the "thinking outside the box" expression to life in a photo.
+        - Group Christmas card photo
+        - A picture where it looks like you're flying 
+        - Team photo all wearing Santa hats
         - Hug a snowman
-        - Tongue on a frozen pole
-        - Make a snow angel
+        - Recreate a well-known album cover as a team.
+        - Find a friendly dog in Frankfurt's Old Town and take a team selfie together.
     - name: Challenges - Medium
       points: 8
       items:
-        - Find and eat a candy cane
-        - Run around a tree 3x singing "Rocking Around the Christmas Tree"
-        - Kiss under the mistletoe
-        - Slide down a hill on a sled
-        - Group Christmas card photo
-        - Sing a Christmas carol to strangers
+        - Head to the Eiserner Steg and recreate the iconic Titanic "I'm flying" scene with the Frankfurt skyline in the background.
+        - Find an object that somehow relates to aviation. Take a photo and explain your reasoning.
+        - Find a group of strangers who are happy to let your entire team join their group photo.
+        - Stand on something tall and shout, "Merry Christmas to all and to all a good night!"
+        - Take a selfie with a real Santa Claus.
+        - Film your team singing a Christmas carol to a group of friendly strangers.
     - name: Challenges - Hard
       points: 10
       items:
-        - Find a stranger who can name each of "The 12 Days of Christmas"
-        - Find a stranger that can name all of Santa's reindeer
-        - Take a selfie with a real Santa Claus
-        - Act out Elf's "I'm singing" scene in a store
-        - Find someone buying a Christmas gift
-        - Have someone share their Christmas cookie recipe with you
-        - Perform lines 21-24 of "A Visit from St. Nicholas"
+        - Sing a Christmas carol to strangers
+        - Find the famous Greek Homer quote mounted on the Eiserner Steg. Translate and understand the meaning. And create a group photo from what you understand.
+        - Somewhere in Frankfurt's Old Town, a historic building has a crane above its entrance. Find it and take a team photo in front of it.
+        - Buy the most absurd item under €5 at the Christmas market. Every team gets a 60-second pitch on "Why Innovation Runway urgently needs this for Q1."
+        - Start with one branded pen from the office. Your mission is to trade it for something better, then keep trading! How far can you go?
+        - Find another GX/EI team and exchange one wearable item per person. Take a group photo showing everyone wearing something borrowed from the other team.
+        - Collect your mystery prop from Berkant at Checkpoint A. Take a creative photo of your prop exploring Frankfurt's Old Town. Then find Jannik at Checkpoint B and deliver the prop safely. Both the photo and the delivery are required to complete your mission!

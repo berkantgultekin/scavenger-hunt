@@ -55,5 +55,4 @@ databases:
     user: scavenger_hunt_party
     region: oregon
     plan: free
-    diskSizeGB: 1
     postgresMajorVersion: "18"

@@ -9,7 +9,7 @@ services:
     branch: main
     autoDeployTrigger: commit
     domains:
-      - www.scavengerhunt.party
+      - 
     envVars:
       - key: DATABASE_URL
         fromDatabase:
@@ -54,6 +54,6 @@ databases:
     databaseName: scavenger_hunt_party
     user: scavenger_hunt_party
     region: oregon
-    plan: basic-1gb
+    plan: free
     diskSizeGB: 1
     postgresMajorVersion: "18"
